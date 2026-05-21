@@ -5,6 +5,10 @@ build/
 dist/
 wheels/
 *.egg-info
+test_data/
+.DS_store
+test_R11299/
+test_R11304/
 
 # Virtual environments
 .venv
